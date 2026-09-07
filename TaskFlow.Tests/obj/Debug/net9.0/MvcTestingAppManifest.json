@@ -1,0 +1,6 @@
+{
+  "TaskFlow.API": "D:\\HAMZA AL SAADO\\Informatics College\\Capstone-Project\\Capstone-Project-BE\\TaskFlow\\TaskFlow.API",
+  "TaskFlow.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\HAMZA AL SAADO\\Informatics College\\Capstone-Project\\Capstone-Project-BE\\TaskFlow\\TaskFlow.Application",
+  "TaskFlow.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\HAMZA AL SAADO\\Informatics College\\Capstone-Project\\Capstone-Project-BE\\TaskFlow\\TaskFlow.Domain",
+  "TaskFlow.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\HAMZA AL SAADO\\Informatics College\\Capstone-Project\\Capstone-Project-BE\\TaskFlow\\TaskFlow.Infrastructure"
+}
